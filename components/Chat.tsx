@@ -4,6 +4,7 @@ import { VoiceProvider } from "@humeai/voice-react";
 import Messages from "./Messages";
 import Controls from "./Controls";
 import StartCall from "./StartCall";
+import CommandCenterBridge from "./CommandCenterBridge";
 import { ComponentRef, useRef } from "react";
 import { toast } from "sonner";
 
@@ -45,6 +46,7 @@ export default function ClientComponent({
           toast.error(error.message);
         }}
       >
+        <CommandCenterBridge />
         <Messages ref={ref} />
         <Controls />
         <StartCall configId={configId} accessToken={accessToken} />

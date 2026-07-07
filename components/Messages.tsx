@@ -14,7 +14,7 @@ const Messages = forwardRef<
   return (
     <motion.div
       layoutScroll
-      className={"grow overflow-auto p-4 pt-24"}
+      className={"grow overflow-auto p-4 pt-96 md:pt-64"}
       ref={ref}
     >
       <motion.div
